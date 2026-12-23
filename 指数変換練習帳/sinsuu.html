@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset = "utf-8">
+<meta name = "viewport" content = "width=device-width, initial-scale=1, viewport-fit=cover">
+
+<link rel = "stylesheet" href="sinsuu.css">
+<title> 進数変換 練習 </title>
+</head>
+
+
+
+<body>
+<main>
+    
+    <h1>進数変換 練習</h1>
+    <p class ="sub">説明</p>
+    <div class ="modes" id ="modes" role = "group" aria-label="問題の種類"></div>
+    <p class="score" id="score">正解 0 / 0 問</p>
+
+    <div class="card">
+    <p class="q" id="q"> </p>
+    <div class ="num" id="num"></div>
+    <p class="tip" id="tip"></p>
+    <input id="ans" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="答え">
+    <div class="row">
+        <button id="check">答え合わせ</button>
+        <button id="next">次の問題</button>
+    </div>
+    <p id="res" aria-live="polite"></p>
+    <div id="ex" hidden></div>
+</div>
+
+
+<!--早見表は作るか悩み中-->
+
+</main>
+    <script src="sinsuu.js"></script>
+</body>
+</html>
+
